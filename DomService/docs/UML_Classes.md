@@ -111,3 +111,7 @@ MainForm --> AudioService
 MainForm --> User
 @enduml
 ```
+
+### PNG-диаграмма
+
+![Диаграмма классов «ДомСервис»](UML_Classes.png)
